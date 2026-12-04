@@ -1,0 +1,15 @@
+/* Write your CSS here */
+.delete-btn {
+  border-width: 0px;
+  background-color: transparent;
+}
+.delete-btn-img {
+  height: 17px;
+  width: 17px;
+}
+.history-list-item {
+  font-size: 17px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 40px;
+  text-transform: capitalize;
+}
